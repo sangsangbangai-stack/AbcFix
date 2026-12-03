@@ -1,0 +1,11 @@
+schema_version = "1.0.0"
+id = "abc_fix"
+version = "0.1.0"
+name = "Alembic Cache Fix"
+tagline = "Edit Alembic cache shapes in edit mode, key them, bake a new abc"
+maintainer = "sangsangbangai-stack"
+type = "add-on"
+website = "https://github.com/sangsangbangai-stack/AbcFix"
+tags = ["Animation", "Import-Export", "Mesh"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
